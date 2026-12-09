@@ -1,7 +1,6 @@
 name = "leancalc"
 version = "0.6.2"
 defaultTargets = ["LeanCalcCode"]
-buildDir = "../../.lean-calc-build/lake"
 
 [[lean_lib]]
 name = "LeanCalcCode"

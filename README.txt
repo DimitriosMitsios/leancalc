@@ -158,8 +158,8 @@ For editor support or library-only checks (no macOS native linking):
   lake build LeanCalcCode
   lake build LeanCalcSpec
   lake build LeanCalcProof
-The default lake build target is implementation only. Build products are stored
-in .lean-calc-build/lake at the repository root. No external Lean package is needed.
+The default lake build target is implementation only. Lake stores its build
+products in SRC/LEAN/.lake (ignored by Git). No external Lean package is needed.
 See SRC/LEAN/README.txt for the ordered reading guide and exact proof scope.
 
 Primary versus secondary specifications
