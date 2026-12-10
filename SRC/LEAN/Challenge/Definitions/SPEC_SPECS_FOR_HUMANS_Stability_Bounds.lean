@@ -1,4 +1,4 @@
-import Challenge.Definitions.CODE.LeanCalc
+import Challenge.Definitions.CODE_LeanCalc
 
 -- copied from "SPEC/SPECS_FOR_HUMANS/Stability/Bounds.lean:16-22"
 section

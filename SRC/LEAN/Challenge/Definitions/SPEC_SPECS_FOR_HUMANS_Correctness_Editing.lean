@@ -1,4 +1,4 @@
-import Challenge.Definitions.CODE.Phase2
+import Challenge.Definitions.CODE_Phase2
 
 -- copied from "SPEC/SPECS_FOR_HUMANS/Correctness/Editing.lean:16-26"
 section

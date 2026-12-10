@@ -1,4 +1,4 @@
-import Challenge.Definitions.CODE.Phase2
+import Challenge.Definitions.CODE_Phase2
 
 -- copied from "CODE/LeanCalc.lean:396-404"
 section

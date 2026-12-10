@@ -1,9 +1,9 @@
 import Std.Data.TreeMap.Lemmas
 import Init.Data.String.Lemmas
-import Challenge.Definitions.CODE.LeanCalc
-import Challenge.Definitions.CODE.Phase2
-import Challenge.Definitions.SPEC.SPECS_FOR_HUMANS.Correctness.Editing
-import Challenge.Definitions.SPEC.SPECS_FOR_HUMANS.Stability.Bounds
+import Challenge.Definitions.CODE_LeanCalc
+import Challenge.Definitions.CODE_Phase2
+import Challenge.Definitions.SPEC_SPECS_FOR_HUMANS_Correctness_Editing
+import Challenge.Definitions.SPEC_SPECS_FOR_HUMANS_Stability_Bounds
 
 -- statement from "PROOF/LeanCalcProofs.lean:365-369"
 section
@@ -18,9 +18,7 @@ end
 section
 namespace LeanCalcProofs
 open LeanCalcSpec
-/-- Taking a section of a sheet produces no more cells than either the original sheet or the
-    requested section allows. If the section’s end is at or before its start, the result has no
-    cells. -/
+/-- Taking a section of a sheet produces no more cells than either the original sheet or the requested section allows. If the section’s end is at or before its start, the result has no cells. -/
 theorem extraction_bounds : LeanCalcSpec.extraction_bounds := sorry
 end LeanCalcProofs
 end
@@ -29,8 +27,7 @@ end
 section
 namespace LeanCalcProofs
 open LeanCalcSpec
-/-- On a sheet made of complete 26-column rows, moving from a cell inside the sheet always
-    leaves the selection inside the sheet. -/
+/-- On a sheet made of complete 26-column rows, moving from a cell inside the sheet always leaves the selection inside the sheet. -/
 theorem navigation_bounded : LeanCalcSpec.navigation_bounded := sorry
 end LeanCalcProofs
 end
@@ -39,8 +36,7 @@ end
 section
 namespace LeanCalcProofs
 open LeanCalcSpec
-/-- Whenever a cell reference is successfully located, both its sheet and its cell exist in the
-    workbook. -/
+/-- Whenever a cell reference is successfully located, both its sheet and its cell exist in the workbook. -/
 theorem resolved_indices_bounded : LeanCalcSpec.resolved_indices_bounded := sorry
 end LeanCalcProofs
 end
@@ -49,8 +45,7 @@ end
 section
 namespace LeanCalcProofs
 open LeanCalcSpec
-/-- The cell-text check accepts text exactly when it has at most 4,096 characters and contains
-    no null character (an invisible character used by some software to mark the end of text). -/
+/-- The cell-text check accepts text exactly when it has at most 4,096 characters and contains no null character (an invisible character used by some software to mark the end of text). -/
 theorem valid_cell_contract : LeanCalcSpec.valid_cell_contract := sorry
 end LeanCalcProofs
 end

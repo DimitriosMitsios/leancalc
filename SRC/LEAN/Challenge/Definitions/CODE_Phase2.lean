@@ -1,4 +1,4 @@
-import Challenge.Definitions.CODE.LeanCalcCore
+import Challenge.Definitions.CODE_LeanCalcCore
 
 -- copied from "CODE/Phase2.lean:5-17"
 section

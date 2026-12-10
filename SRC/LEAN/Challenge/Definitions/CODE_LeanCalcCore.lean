@@ -1,5 +1,5 @@
 import Init.Data.Rat
-import Challenge.Definitions.CODE.SparseGrid
+import Challenge.Definitions.CODE_SparseGrid
 
 -- copied from "CODE/LeanCalcCore.lean:7-7"
 section
